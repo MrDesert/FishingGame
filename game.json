@@ -10,12 +10,12 @@
     "gallery": [],
     "promo": {
         "banners": [
-            "FishingADBanner1.jpeg",
-            "FishingADBanner2.jpeg",
-            "FishingADBanner3.jpeg",
-            "FishingADBanner4.jpeg",
-            "FishingADBanner5.jpeg",
-            "FishingADBanner6.jpeg"
+            "PROMO/BANNERS/FishingADBanner1.jpeg",
+            "PROMO/BANNERS/FishingADBanner2.jpeg",
+            "PROMO/BANNERS/FishingADBanner3.jpeg",
+            "PROMO/BANNERS/FishingADBanner4.jpeg",
+            "PROMO/BANNERS/FishingADBanner5.jpeg",
+            "PROMO/BANNERS/FishingADBanner6.jpeg"
         ],
         "videos": []
     }
